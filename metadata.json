@@ -1,0 +1,7 @@
+{
+  "name": "AISTA",
+  "description": "A real-time AI classroom monitoring system that analyzes student engagement, provides live pedagogical suggestions to teachers, and automatically generates session notes.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
